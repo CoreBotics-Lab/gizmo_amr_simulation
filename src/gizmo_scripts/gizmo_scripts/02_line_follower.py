@@ -46,6 +46,9 @@ class ColorContourTracker(Node):
         self.get_logger().info("CV Node started. Waiting for '/camera/image_raw'...")
 
     def image_callback(self, msg: Image):
+        if msg is None:
+            return
+            
         error_msg = Float32()
         frame = self.bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
         height, width = frame.shape[:2]

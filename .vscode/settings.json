@@ -81,5 +81,7 @@
         "**/_legacy_build": true,
         "**/_legacy_install": true,
         "**/_legacy_log": true
-    }
+    },
+    "python-envs.defaultEnvManager": "renan-r-santos.pixi-code:pixi",
+    "python-envs.defaultPackageManager": "renan-r-santos.pixi-code:pixi"
 }
