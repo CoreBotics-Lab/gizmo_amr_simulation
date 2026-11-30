@@ -15,9 +15,6 @@
         "${workspaceFolder}/.pixi/envs/default/lib/python3.14/site-packages"
     ],
 
-    // --- Pixi Code Extension ---
-    "pixi-code.pixiExecutable": "~/.pixi/bin/pixi",
-
     // --- C++ & Clangd ---
     "C_Cpp.intelliSenseEngine": "disabled",
     "clangd.arguments": [
@@ -81,7 +78,5 @@
         "**/_legacy_build": true,
         "**/_legacy_install": true,
         "**/_legacy_log": true
-    },
-    "python-envs.defaultEnvManager": "renan-r-santos.pixi-code:pixi",
-    "python-envs.defaultPackageManager": "renan-r-santos.pixi-code:pixi"
+    }
 }
