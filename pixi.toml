@@ -45,3 +45,6 @@ compilers = "*"
 cmake = "*"
 ninja = "*"
 ros-lyrical-plotjuggler-ros = ">=2.3.1,<3"
+
+[pypi-dependencies]
+pupil-apriltags = ">=1.0.4.post11, <2"

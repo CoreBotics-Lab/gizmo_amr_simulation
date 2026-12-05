@@ -5,6 +5,7 @@ from sensor_msgs.msg import Image
 
 import cv2
 from cv_bridge import CvBridge
+from pupil_apriltags import Detector
 
 class Apriltag_Tracker(Node):
     def __init__(self) -> None:
