@@ -22,7 +22,7 @@ class Apriltag_Tracker(Node):
         self.camera_info_sub = self.create_subscription(CameraInfo, '/camera/camera_info', self.camera_info_callback, 10)
 
         self.TAG_SIZE_M = 0.10
-        self.detector = Detector(families="tag36h11")
+        self.detector = Detector(families="tag36h11", nthreads=2, quad_decimate=1.0)
 
     def image_callback(self, msg: Image) -> None:
         if msg is None or self.camera_params is None or self.K is None or self.D is None:
